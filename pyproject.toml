@@ -34,7 +34,7 @@ dependencies = [
     "psycopg[binary]==3.3.6",
     # API GraphQL e comando `php-map ui`.
     "fastapi==0.141.1",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "strawberry-graphql==0.327.7",
 ]
 
